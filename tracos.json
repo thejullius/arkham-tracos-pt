@@ -1,0 +1,4438 @@
+{
+ "sobre": "Traços (traits) de Arkham Horror: The Card Game, inglês → português do Brasil. conferido=true: alguém viu o traço impresso na carta física em português (campos revisor, caixa, carta, data). conferido=false: sugestão ainda não conferida (campo origem diz de onde veio).",
+ "site": "https://thejullius.github.io/arkham-tracos-pt/",
+ "gerado": "2026-12-26",
+ "tracos": [
+  {
+   "en": "Abandoned",
+   "pt": "Abandonado",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Abomination",
+   "pt": "Abominação",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Mother",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Agency",
+   "pt": "Agência",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Alexandria",
+   "pt": "Alexandria",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Ally",
+   "pt": "Aliado",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Valentino Rivas",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Altered",
+   "pt": "Alterado",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich"
+   ]
+  },
+  {
+   "en": "Ancient",
+   "pt": "Remoto",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Kadatheron",
+   "data": "2026-12-26",
+   "caixas": [
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Ancient One",
+   "pt": "Ancião",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Azathoth",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Apiary",
+   "pt": "Apiário",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Central Chamber",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Arkham",
+   "pt": "Arkham",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Loja do Crepúsculo Prateado",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Arkham Asylum",
+   "pt": "Asilo Arkham",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa"
+   ]
+  },
+  {
+   "en": "Armor",
+   "pt": "Armadura",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Diving Suit",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Caminho para Carcosa",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Artifact",
+   "pt": "Artefato",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Grisly \"Mask\" (Is It Actually Alive?)",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Artist",
+   "pt": "Artista",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Richard Upton Pickman (Venerable Ghoul)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "Os Devoradores de Sonhos",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Assistant",
+   "pt": "Assistente",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Penny White",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Augury",
+   "pt": "Augúrio",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Avatar",
+   "pt": "Avatar",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "High Priest Not to Be Described (Agent of the Other Gods)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Basement",
+   "pt": "Porão",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Private Room",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Bazaar",
+   "pt": "Bazar",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Believer",
+   "pt": "Convicto",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Blessed",
+   "pt": "Abençoado",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Worry Rock (Token of Safety)",
+   "data": "2026-12-26",
+   "caixas": [
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Blight",
+   "pt": "Praga",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Poisoned Marsh",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Blunder",
+   "pt": "Tropeço",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Dangerous Curiosity",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Bog",
+   "pt": "Brejo",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Covered Bridge",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ],
+   "sugestao_anterior": "Pântano"
+  },
+  {
+   "en": "Bold",
+   "pt": "Audaz",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Boon",
+   "pt": "Dádiva",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Vale Lantern (Beacon of Hope)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Círculo Desfeito",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Broken",
+   "pt": "Instável",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Buenos Aires",
+   "pt": "Buenos Aires",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Byakhee",
+   "pt": "Byakhee",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Moonbound Byakhee",
+   "data": "2026-12-26",
+   "caixas": [
+    "Caixa Básica",
+    "O Caminho para Carcosa",
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Bystander",
+   "pt": "Espectador",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Campsite",
+   "pt": "Acampamento",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Cart",
+   "pt": "Carrinho",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Mine Cart (Reliable but Broken)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ],
+   "sugestao_anterior": "Carroça"
+  },
+  {
+   "en": "Cave",
+   "pt": "Caverna",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Crystal Nursery",
+   "data": "2026-12-26",
+   "caixas": [
+    "Caixa Básica",
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Central",
+   "pt": "Central",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Southside",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Charm",
+   "pt": "Talismã",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Little Sylvie (A Cracked Memento)",
+   "data": "2026-12-26",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Chosen",
+   "pt": "Escolhido",
+   "conferido": false,
+   "origem": "pt.arkhamdb",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Circle",
+   "pt": "Círculo",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Círculo das Bruxas",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Círculo Desfeito"
+   ]
+  },
+  {
+   "en": "City",
+   "pt": "Cidade",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Kadatheron",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Civic",
+   "pt": "Cívico",
+   "conferido": false,
+   "origem": "pt.arkhamdb",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Clairvoyant",
+   "pt": "Clarividente",
+   "conferido": false,
+   "origem": "pt.arkhamdb",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Círculo Desfeito",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Clothing",
+   "pt": "Vestuário",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Clover Club",
+   "pt": "Clover Club",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich"
+   ]
+  },
+  {
+   "en": "Coastal",
+   "pt": "Costeiro",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Rocky Shoreline",
+   "data": "2026-12-26",
+   "caixas": [
+    "A Conspiração de Innsmouth",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Colour",
+   "pt": "Cor",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Prismatic Shard (Alien Meteorite)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Completed",
+   "pt": "Concluída",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Plumb the Depths (Mastered Acumen)",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ],
+   "sugestao_anterior": "Completo"
+  },
+  {
+   "en": "Composure",
+   "pt": "Compostura",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Condition",
+   "pt": "Condição",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Old Memory (Remnant of Humanity)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Círculo Desfeito",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Connection",
+   "pt": "Conexão",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Conspirator",
+   "pt": "Conspirador",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Construct",
+   "pt": "Constructo",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Persistent Construct",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Corruption",
+   "pt": "Corrupção",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Coterie",
+   "pt": "Confraria",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Covenant",
+   "pt": "Aliança",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Creature",
+   "pt": "Criatura",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Brown Jenkins",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Criminal",
+   "pt": "Criminoso",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Ruby Standish (Master Thief)",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Cthulhu",
+   "pt": "Cthulhu",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Cthulhu (Wicked Claw)",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Cultist",
+   "pt": "Cultista",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "August Lindquist",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Curse",
+   "pt": "Maldição",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Familiar Intrometido",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Cursed",
+   "pt": "Amaldiçoado",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Little Sylvie (A Cracked Memento)",
+   "data": "2026-12-26",
+   "caixas": [
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Dark",
+   "pt": "Escuro",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Bear Den",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Dark Young",
+   "pt": "Jovem Sombrio",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica"
+   ]
+  },
+  {
+   "en": "Deep One",
+   "pt": "Abissal",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Deep One Matron",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Depths",
+   "pt": "Profundezas",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Sea of Pitch",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Desperate",
+   "pt": "Desesperado",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa"
+   ]
+  },
+  {
+   "en": "Detective",
+   "pt": "Detetive",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "John Raymond Legrasse (Hunting for Answers)",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Developed",
+   "pt": "Desenvolvido",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Dhole",
+   "pt": "Dhole",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Slithering Dhole",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Dilemma",
+   "pt": "Dilema",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Dormant",
+   "pt": "Dormente",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Foyer",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ],
+   "sugestao_anterior": "Adormecido"
+  },
+  {
+   "en": "Double",
+   "pt": "Dobro",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Dreamer",
+   "pt": "Sonhador",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Virgil Gray (Writer of Strange Tales)",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Dreamlands",
+   "pt": "Terras Oníricas",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Nasht (Priest of the Dreamlands)",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ],
+   "sugestao_anterior": "Terras dos Sonhos"
+  },
+  {
+   "en": "Drifter",
+   "pt": "Andarilho",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Dunwich",
+   "pt": "Dunwich",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich"
+   ]
+  },
+  {
+   "en": "Eidolon",
+   "pt": "Eidolon",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Elder Thing",
+   "pt": "Coisa Ancestral",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Elite",
+   "pt": "Elite",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Herege",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Emissary",
+   "pt": "Emissário",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Cosmic Emissary (The Brilliance)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Enclave",
+   "pt": "Enclave",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Lost Campsite",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Endtimes",
+   "pt": "Fim dos Tempos",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Um Mundo em Escuridão",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Enraged",
+   "pt": "Irado",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Cthulhu (Wicked Claw)",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ],
+   "sugestao_anterior": "Enfurecido"
+  },
+  {
+   "en": "Entrepreneur",
+   "pt": "Empreendedor",
+   "conferido": false,
+   "origem": "pt.arkhamdb",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Evidence",
+   "pt": "Evidência",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Seafloor Frieze",
+   "data": "2026-12-25",
+   "caixas": [
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Exhibit",
+   "pt": "Exposição",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Expedition",
+   "pt": "Expedition",
+   "conferido": false,
+   "origem": "pt.arkhamdb",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Expert",
+   "pt": "Especialista",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Extradimensional",
+   "pt": "Extradimensional",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Local do Sacrifício",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Eztli",
+   "pt": "Eztli",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Falcon Point",
+   "pt": "Falcon Point",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Familiar",
+   "pt": "Familiar",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Brown Jenkins",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Círculo Desfeito"
+   ]
+  },
+  {
+   "en": "Farm",
+   "pt": "Fazenda",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Pasture",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Fated",
+   "pt": "Predestinado",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Favor",
+   "pt": "Favor",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "O Círculo Desfeito",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Field",
+   "pt": "Campo",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Outer Fields (Rancid Crops)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Firearm",
+   "pt": "Arma de Fogo",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Flaw",
+   "pt": "Defeito",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Flora",
+   "pt": "Flora",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Grasping Tendril",
+   "data": "2026-12-26",
+   "caixas": [
+    "A Era Esquecida",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Footwear",
+   "pt": "Calçado",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Círculo Desfeito",
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Forbidden",
+   "pt": "Proibido",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Forbidden Lands",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Forest",
+   "pt": "Floresta",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Bear Den",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ],
+   "sugestao_anterior": "Mata"
+  },
+  {
+   "en": "Forgotten",
+   "pt": "Esquecido",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Fortune",
+   "pt": "Sorte",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Front",
+   "pt": "Frente",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "La Bella Luna",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Future",
+   "pt": "Futuro",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Gambit",
+   "pt": "Gambito",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Geist",
+   "pt": "Geist",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "",
+   "carta": "",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "O Círculo Desfeito",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Ghast",
+   "pt": "Abantesma",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Hunting Ghast",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ],
+   "sugestao_anterior": "Ghast"
+  },
+  {
+   "en": "Ghoul",
+   "pt": "Carniçal",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Richard Upton Pickman (Venerable Ghoul)",
+   "data": "2026-12-26",
+   "caixas": [
+    "Caixa Básica",
+    "O Caminho para Carcosa",
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Glacier",
+   "pt": "Geleira",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Glyph",
+   "pt": "Glifo",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Ancient Relic (Leering Visage)",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Grant",
+   "pt": "Financiamento",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Graveyard",
+   "pt": "Cemitério",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Mysterious Stairs",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Ground Floor",
+   "pt": "Primeiro Andar",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Gug",
+   "pt": "Gug",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Gug Sentinel",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Hardship",
+   "pt": "Adversidade",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Haunted",
+   "pt": "Assombrado",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Havana",
+   "pt": "Havana",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Hazard",
+   "pt": "Risco",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Parasitic Transformation",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Hemlock Vale",
+   "pt": "Hemlock Vale",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "The Crossroads (Day)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Hex",
+   "pt": "Sortilégio",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Atraído pelas Estrelas",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Hideout",
+   "pt": "Esconderijo",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Historical Society",
+   "pt": "Sociedade Histórica",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa"
+   ]
+  },
+  {
+   "en": "Humanoid",
+   "pt": "Humanoide",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Valentino Rivas",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Hunter",
+   "pt": "Caçador",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Helen Peters (The Eldest Sister)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Legado de Dunwich",
+    "Os Devoradores de Sonhos",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Hybrid",
+   "pt": "Híbrido",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Illicit",
+   "pt": "Ilícito",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Improvised",
+   "pt": "Improvisado",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Incomplete",
+   "pt": "Incompleta",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Plumb the Depths (Compulsive Research)",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ],
+   "sugestao_anterior": "Incompleto"
+  },
+  {
+   "en": "Injury",
+   "pt": "Ferimento",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "Limiar da Terra",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Innate",
+   "pt": "Inato",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Old Memory (Remnant of Humanity)",
+   "data": "2026-12-26",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Innocent",
+   "pt": "Inocente",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "The Captives (Star Children)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Innsmouth",
+   "pt": "Innsmouth",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Insect",
+   "pt": "Inseto",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Brood Queen (Dying Mother)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Insight",
+   "pt": "Introspecção",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Instrument",
+   "pt": "Instrumento",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Island",
+   "pt": "Ilha",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Istanbul",
+   "pt": "Istambul",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Item",
+   "pt": "Item",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "",
+   "carta": "",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Job",
+   "pt": "Trabalho",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Jungle",
+   "pt": "Selva",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Kadath",
+   "pt": "Kadath",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Onyx Gates",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Keeper",
+   "pt": "Custódio",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Winged Keeper",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ],
+   "sugestao_anterior": "Detentor"
+  },
+  {
+   "en": "Key",
+   "pt": "Chave",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich"
+   ]
+  },
+  {
+   "en": "Kuala Lumpur",
+   "pt": "Kuala Lumpur",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Lair",
+   "pt": "Covil",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Dreamer's Rest",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Leng",
+   "pt": "Leng",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Onyx Gates",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Lift",
+   "pt": "Elevador",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Great Lift (Inactive)",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Lit",
+   "pt": "Aceso",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Vale Lantern (Beacon of Hope)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ],
+   "sugestao_anterior": "Iluminado"
+  },
+  {
+   "en": "Locus Site",
+   "pt": "Lócus",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Lodge",
+   "pt": "Loja",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Sanctum Interno",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Círculo Desfeito"
+   ]
+  },
+  {
+   "en": "London",
+   "pt": "Londres",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Madness",
+   "pt": "Loucura",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Mainland",
+   "pt": "Continente",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Marrakesh",
+   "pt": "Marrakech",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Mask",
+   "pt": "Máscara",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Medic",
+   "pt": "Médico",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Dr. Shivani Maheswaran (Emergency Physician)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Melee",
+   "pt": "Corpo a corpo",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Mexico City",
+   "pt": "Cidade do México",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Midtown",
+   "pt": "Centro",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Mirage",
+   "pt": "Miragem",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Miskatonic",
+   "pt": "Miskatonic",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Classe de Física",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Mnar",
+   "pt": "Mnar",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Kadatheron",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Monster",
+   "pt": "Monstro",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "",
+   "carta": "",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Mountain",
+   "pt": "Montanha",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Mt. Ngranek",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Mountains",
+   "pt": "Montanhas",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Mutated",
+   "pt": "Mutante",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Ursine Hybrid (Glowing Abomination)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Mystery",
+   "pt": "Mistério",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Nest",
+   "pt": "Ninho",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Central Chamber",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Nightgaunt",
+   "pt": "Noctétrico",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Tenebrous Nightgaunt",
+   "data": "2026-12-26",
+   "caixas": [
+    "Caixa Básica",
+    "Os Devoradores de Sonhos",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Obstacle",
+   "pt": "Obstáculo",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Sickening Webs",
+   "data": "2026-12-26",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Occult",
+   "pt": "Oculto",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Ocean",
+   "pt": "Oceano",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Omen",
+   "pt": "Presságio",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Canção do Psicopompo",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Ooth-Nargai",
+   "pt": "Ooth-Nargai",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Temple of Unattainable Desires",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Oriab",
+   "pt": "Oriab",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Nameless Ruins",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Otherworld",
+   "pt": "Outro Mundo",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Corte dos Grandes Antigos",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Outsider",
+   "pt": "Forasteiro",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Pact",
+   "pt": "Pacto",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Barganha Sussurrada",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Paradox",
+   "pt": "Paradoxo",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Paris",
+   "pt": "Paris",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa"
+   ]
+  },
+  {
+   "en": "Passageway",
+   "pt": "Passagem",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Luminous Archives (Archive of History)",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Conspiração de Innsmouth",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Patron",
+   "pt": "Patrono",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Performer",
+   "pt": "Intérprete",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Pnakotus",
+   "pt": "Pnakotus",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Poison",
+   "pt": "Veneno",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Police",
+   "pt": "Polícia",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Port",
+   "pt": "Porto",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Kadatheron",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Possessed",
+   "pt": "Possuído",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Power",
+   "pt": "Poder",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Caos Definitivo",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Legado de Dunwich",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Practiced",
+   "pt": "Treinado",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Present-Day",
+   "pt": "Dias Atuais",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Private",
+   "pt": "Privado",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa"
+   ]
+  },
+  {
+   "en": "Profession",
+   "pt": "Profissão",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": []
+  },
+  {
+   "en": "R'lyeh",
+   "pt": "R'lyeh",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Grisly \"Mask\" (Is It Actually Alive?)",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Rail",
+   "pt": "Trilhos",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Control Station",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Ranged",
+   "pt": "À Distância",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Limiar da Terra",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Relic",
+   "pt": "Relíquia",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "",
+   "carta": "",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Reporter",
+   "pt": "Repórter",
+   "conferido": true,
+   "origem": "pt.arkhamdb",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Andy Van Nortwick (Ambitious Journalist)",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Legado de Dunwich",
+    "As Chaves Escarlates",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Research",
+   "pt": "Pesquisa",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Resident",
+   "pt": "Residente",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Theo Peters (Jack of All Trades)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ],
+   "sugestao_anterior": "Morador"
+  },
+  {
+   "en": "Resolute",
+   "pt": "Resoluto",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Risen",
+   "pt": "Ressurgido",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Ritual",
+   "pt": "Ritual",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Ritual Site",
+   "pt": "Local do Ritual",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "River",
+   "pt": "Rio",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Rio Miskatonic",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Círculo Desfeito"
+   ]
+  },
+  {
+   "en": "Road",
+   "pt": "Estrada",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Rooftop",
+   "pt": "Telhado",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Eastern Rooftops",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Room",
+   "pt": "Cômodo",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Foyer",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ],
+   "sugestao_anterior": "Quarto"
+  },
+  {
+   "en": "Rot",
+   "pt": "Podridão",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Ruined",
+   "pt": "Arruinado",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Southside (Ruined)",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Ruins",
+   "pt": "Ruínas",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Pearl Estate Ruins",
+   "data": "2026-12-26",
+   "caixas": [
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Salem",
+   "pt": "Salém",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Calabouço de Salém, 1692",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Círculo Desfeito"
+   ]
+  },
+  {
+   "en": "Sanctum",
+   "pt": "Sanctum",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Sanctum Interno",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Scheme",
+   "pt": "Esquema",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "A Marca da Ordem",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Scholar",
+   "pt": "Acadêmico",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Science",
+   "pt": "Ciência",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Scion",
+   "pt": "Descendente",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Seafloor",
+   "pt": "Fundo do Mar",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Ancient Gallery",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ],
+   "sugestao_anterior": "Leito Marinho"
+  },
+  {
+   "en": "Second Floor",
+   "pt": "Segundo Andar",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Sentinel Hill",
+   "pt": "Colina Sentinela",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich"
+   ]
+  },
+  {
+   "en": "Serpent",
+   "pt": "Serpente",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Service",
+   "pt": "Serviço",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Círculo Desfeito",
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Servitor",
+   "pt": "Serviçal",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Anette Mason",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Shattered",
+   "pt": "Estilhaçado",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "The Abyss (Spiraling Oblivion)",
+   "data": "2026-12-26",
+   "caixas": [
+    "A Era Esquecida",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Ship",
+   "pt": "Navio",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "The White Ship",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Shoggoth",
+   "pt": "Shoggoth",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Silver Twilight",
+   "pt": "Crepúsculo Prateado",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "August Lindquist",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Círculo Desfeito",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Skai",
+   "pt": "Skai",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Dylath-Leen",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Socialite",
+   "pt": "Socialite",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Valentino Rivas",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Círculo Desfeito",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Song",
+   "pt": "Canção",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Círculo Desfeito"
+   ]
+  },
+  {
+   "en": "Sorcerer",
+   "pt": "Feiticeiro",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Randall Tillinghast (Out for Your Blood)",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Spectral",
+   "pt": "Espectral",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Quarto de Keziah",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Círculo Desfeito"
+   ]
+  },
+  {
+   "en": "Spell",
+   "pt": "Magia",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "",
+   "carta": "",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Spider",
+   "pt": "Aranha",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Corrupted Orderly",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Spirit",
+   "pt": "Espírito",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "St Mary's",
+   "pt": "Hospital St. Mary",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Private Room",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ],
+   "sugestao_anterior": "St. Mary"
+  },
+  {
+   "en": "Stable",
+   "pt": "Estável",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Staff",
+   "pt": "Funcionário",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Corrupted Orderly",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Star Spawn",
+   "pt": "Progênie das Estrelas",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "The Inescapable (Tireless Pursuer)",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ],
+   "sugestao_anterior": "Cria Estelar"
+  },
+  {
+   "en": "Station",
+   "pt": "Estação",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Control Station",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Steps",
+   "pt": "Degraus",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Base of the Steps",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ],
+   "sugestao_anterior": "Escadaria"
+  },
+  {
+   "en": "Stowaway",
+   "pt": "Clandestino",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Mother",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Summit",
+   "pt": "Cume",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Glyph Orrery",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Summon",
+   "pt": "Invocação",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Os Devoradores de Sonhos",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Sunken",
+   "pt": "Submerso",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Open Water",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Supply",
+   "pt": "Suprimento",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Laudanum (Desperate Measures)",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Surface",
+   "pt": "Superfície",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Moon-Forest",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Suspect",
+   "pt": "Suspeito",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Syndicate",
+   "pt": "Sindicato",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Gang Informant",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Legado de Dunwich",
+    "Os Devoradores de Sonhos",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Synergy",
+   "pt": "Sinergia",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Tactic",
+   "pt": "Tática",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Talent",
+   "pt": "Talento",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Tarot",
+   "pt": "Tarô",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Círculo Desfeito"
+   ]
+  },
+  {
+   "en": "Task",
+   "pt": "Tarefa",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Plumb the Depths (Compulsive Research)",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Temple",
+   "pt": "Templo",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Temple of Unattainable Desires",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Tenochtitlán",
+   "pt": "Tenochtitlán",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Terror",
+   "pt": "Terror",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Sonhos Inquietantes",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Third Floor",
+   "pt": "Terceiro Andar",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Tindalos",
+   "pt": "Tindalos",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Tome",
+   "pt": "Tomo",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "",
+   "carta": "",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Tool",
+   "pt": "Ferramenta",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Vale Lantern (Beacon of Hope)",
+   "data": "2026-12-26",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Tower",
+   "pt": "Torre",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Train",
+   "pt": "Trem",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich"
+   ]
+  },
+  {
+   "en": "Trap",
+   "pt": "Armadilha",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "A Conspiração de Innsmouth",
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Trick",
+   "pt": "Truque",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Unbroken",
+   "pt": "Íntegro",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Uncharted",
+   "pt": "Inexplorado",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Limiar da Terra"
+   ]
+  },
+  {
+   "en": "Unlit",
+   "pt": "Apagado",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Vale Lantern (Extinguished Light)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Unstable",
+   "pt": "Volátil",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Upgrade",
+   "pt": "Aprimoramento",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Vale",
+   "pt": "Vale",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Peaks of Thok",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Vault",
+   "pt": "Cofre",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Undersea Vault",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ],
+   "sugestao_anterior": "Câmara"
+  },
+  {
+   "en": "Vehicle",
+   "pt": "Veículo",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Mine Cart (Reliable but Broken)",
+   "data": "2026-12-26",
+   "caixas": [
+    "A Conspiração de Innsmouth",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Veteran",
+   "pt": "Veterano",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Gavriella Mizrah",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Void",
+   "pt": "Vazio",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Caminho para o Vazio",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Círculo Desfeito"
+   ]
+  },
+  {
+   "en": "Walkway",
+   "pt": "Passarela",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Shattered Ruins",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Warden",
+   "pt": "Protetor",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Nasht (Priest of the Dreamlands)",
+   "data": "2026-12-26",
+   "caixas": [
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Wastes",
+   "pt": "Agreste",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Forbidden Lands",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ],
+   "sugestao_anterior": "Terras Devastadas"
+  },
+  {
+   "en": "Wayfarer",
+   "pt": "Viajante",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Dr. Rosa Marquez (Best in Her Field)",
+   "data": "2026-12-26",
+   "caixas": [
+    "A Era Esquecida",
+    "Os Devoradores de Sonhos",
+    "Limiar da Terra",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Weapon",
+   "pt": "Arma",
+   "conferido": false,
+   "origem": "glossário",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Caminho para Carcosa",
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos",
+    "A Conspiração de Innsmouth",
+    "Limiar da Terra",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale",
+    "A Cidade Submersa"
+   ]
+  },
+  {
+   "en": "Wilderness",
+   "pt": "Natureza Selvagem",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Witch",
+   "pt": "Bruxa",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "",
+   "carta": "",
+   "data": "2026-12-25",
+   "caixas": [
+    "A Era Esquecida",
+    "O Círculo Desfeito",
+    "As Chaves Escarlates",
+    "O Banquete de Hemlock Vale"
+   ]
+  },
+  {
+   "en": "Witch House",
+   "pt": "Casa da Bruxa",
+   "conferido": true,
+   "origem": "imagem pt",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Local do Sacrifício",
+   "data": "2026-12-25",
+   "caixas": [
+    "O Círculo Desfeito"
+   ]
+  },
+  {
+   "en": "Woods",
+   "pt": "Floresta",
+   "conferido": true,
+   "origem": "glossário",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Círculo das Bruxas",
+   "data": "2026-12-25",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "O Círculo Desfeito",
+    "Os Devoradores de Sonhos"
+   ]
+  },
+  {
+   "en": "Y'ha-nthlei",
+   "pt": "Y'ha-nthlei",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Conspiração de Innsmouth"
+   ]
+  },
+  {
+   "en": "Yithian",
+   "pt": "Yithiano",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "Caixa Básica",
+    "O Legado de Dunwich",
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Yoth",
+   "pt": "Yoth",
+   "conferido": false,
+   "origem": "imagem pt",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "A Era Esquecida"
+   ]
+  },
+  {
+   "en": "Yuggoth",
+   "pt": "Yuggoth",
+   "conferido": false,
+   "origem": "sugestão IA",
+   "revisor": "",
+   "caixa": "",
+   "carta": "",
+   "data": "",
+   "caixas": [
+    "As Chaves Escarlates"
+   ]
+  },
+  {
+   "en": "Zoog",
+   "pt": "Zoog",
+   "conferido": true,
+   "origem": "sugestão IA",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Ancient Zoog",
+   "data": "2026-12-26",
+   "caixas": [
+    "Os Devoradores de Sonhos"
+   ]
+  }
+ ]
+}
