@@ -42,14 +42,15 @@ tem o nome em português.
 
 ## Ajudar a conferir
 
-1. Abra a [página de revisão](https://thejullius.github.io/arkham-tracos-pt/revisar/) e escolha a caixa que você tem.
+1. Abra a [página de revisão](https://thejullius.github.io/arkham-tracos-pt/revisar/) e escreva seu nome. Cartas de
+   campanha: escolha a caixa que você tem. Cartas de investigador: escolha "Investigador"; elas vêm de todas as
+   expansões juntas, em montes por classe, tipo e nível.
 2. Ache a carta indicada, compare o traço impresso com a sugestão e clique em Aprovado. Se estiver diferente, digite
    o que está impresso.
-3. Escreva seu nome, clique em **Exportar revisões** e anexe o arquivo numa
-   [issue](https://github.com/thejullius/arkham-tracos-pt/issues/new).
+3. Clique em **Exportar revisões** e envie o arquivo para quem te passou o link.
 
-Seu nome entra na lista ao lado dos traços que você conferiu. As páginas são geradas por script: mande a revisão pela
-issue, não por pull request no HTML.
+Seu nome entra na lista ao lado dos traços que você conferiu. As páginas são geradas por script: mande o
+arquivo exportado, não um pull request no HTML.
 
 ## Aviso
 
