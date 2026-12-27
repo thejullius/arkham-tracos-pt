@@ -38,12 +38,12 @@
   {
    "en": "Agency",
    "pt": "Agência",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Reforços da Agência",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Círculo Desfeito",
@@ -246,12 +246,12 @@
   {
    "en": "Augury",
    "pt": "Augúrio",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Era Esquecida",
+   "carta": "Recordar o Futuro",
+   "data": "2026-12-26",
    "caixas": [
     "A Era Esquecida",
     "Os Devoradores de Sonhos",
@@ -305,12 +305,12 @@
   {
    "en": "Believer",
    "pt": "Convicto",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Era Esquecida",
+   "carta": "Padre Mateo (O Sacerdote)",
+   "data": "2026-12-26",
    "caixas": [
     "O Legado de Dunwich",
     "A Era Esquecida",
@@ -323,8 +323,8 @@
    "conferido": true,
    "origem": "glossário",
    "revisor": "Júlio Gonçalves",
-   "caixa": "O Banquete de Hemlock Vale",
-   "carta": "Worry Rock (Token of Safety)",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Sacred Covenant",
    "data": "2026-12-26",
    "caixas": [
     "A Era Esquecida",
@@ -384,12 +384,12 @@
   {
    "en": "Bold",
    "pt": "Audaz",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Era Esquecida",
+   "carta": "Cena do Crime",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "A Era Esquecida",
@@ -558,12 +558,12 @@
   {
    "en": "Chosen",
    "pt": "Escolhido",
-   "conferido": false,
+   "conferido": true,
    "origem": "pt.arkhamdb",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Lily Chen (A Artista Marcial)",
+   "data": "2026-12-26",
    "caixas": [
     "Limiar da Terra",
     "As Chaves Escarlates"
@@ -599,12 +599,12 @@
   {
    "en": "Civic",
    "pt": "Cívico",
-   "conferido": false,
+   "conferido": true,
    "origem": "pt.arkhamdb",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "As Chaves Escarlates",
+   "carta": "Charlie Kane (O Político)",
+   "data": "2026-12-26",
    "caixas": [
     "As Chaves Escarlates",
     "A Cidade Submersa"
@@ -613,12 +613,12 @@
   {
    "en": "Clairvoyant",
    "pt": "Clarividente",
-   "conferido": false,
+   "conferido": true,
    "origem": "pt.arkhamdb",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Gloria Goldberg (The Writer)",
+   "data": "2026-12-26",
    "caixas": [
     "O Círculo Desfeito",
     "A Cidade Submersa"
@@ -627,12 +627,12 @@
   {
    "en": "Clothing",
    "pt": "Vestuário",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Botas de Caminhada",
+   "data": "2026-12-26",
    "caixas": [
     "O Legado de Dunwich",
     "O Caminho para Carcosa",
@@ -702,12 +702,12 @@
   {
    "en": "Composure",
    "pt": "Compostura",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Caminho para Carcosa",
+   "carta": "Treinamento de Combate",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "Limiar da Terra"
@@ -732,12 +732,12 @@
   {
    "en": "Connection",
    "pt": "Conexão",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Investimentos",
+   "data": "2026-12-26",
    "caixas": [
     "A Era Esquecida",
     "O Círculo Desfeito",
@@ -748,12 +748,12 @@
   {
    "en": "Conspirator",
    "pt": "Conspirador",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Legado de Dunwich",
+   "carta": "O Homem da Luva Vermelha (Ele Nunca Esteve Lá)",
+   "data": "2026-12-26",
    "caixas": [
     "O Legado de Dunwich",
     "A Era Esquecida",
@@ -801,16 +801,18 @@
   },
   {
    "en": "Covenant",
-   "pt": "Aliança",
-   "conferido": false,
+   "pt": "Tratado",
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Blasphemous Covenant",
+   "data": "2026-12-26",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "sugestao_anterior": "Aliança",
+   "comentario": "Aparece apenas no Innsmouth, tradução usada pela IC do vaquinha"
   },
   {
    "en": "Creature",
@@ -991,12 +993,12 @@
   {
    "en": "Desperate",
    "pt": "Desesperado",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Caminho para Carcosa",
+   "carta": "Faça Suas Preces",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa"
    ]
@@ -1022,12 +1024,12 @@
   {
    "en": "Developed",
    "pt": "Desenvolvido",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Inspiring Presence",
+   "data": "2026-12-26",
    "caixas": [
     "O Legado de Dunwich",
     "A Era Esquecida",
@@ -1053,12 +1055,12 @@
   {
    "en": "Dilemma",
    "pt": "Dilema",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "As Chaves Escarlates",
+   "carta": "Na Encruzilhada",
+   "data": "2026-12-26",
    "caixas": [
     "As Chaves Escarlates"
    ]
@@ -1080,12 +1082,12 @@
   {
    "en": "Double",
    "pt": "Dobro",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Task Force",
+   "data": "2026-12-26",
    "caixas": [
     "As Chaves Escarlates",
     "O Banquete de Hemlock Vale"
@@ -1122,12 +1124,12 @@
   {
    "en": "Drifter",
    "pt": "Andarilho",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Luke Robinson (The Dreamer)",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -1260,12 +1262,12 @@
   {
    "en": "Entrepreneur",
    "pt": "Empreendedor",
-   "conferido": false,
+   "conferido": true,
    "origem": "pt.arkhamdb",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Daniela Reyes (A Mecânica)",
+   "data": "2026-12-26",
    "caixas": [
     "Limiar da Terra",
     "A Cidade Submersa"
@@ -1315,12 +1317,12 @@
   {
    "en": "Expert",
    "pt": "Especialista",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Legado de Dunwich",
+   "carta": "Golpe Feroz",
+   "data": "2026-12-26",
    "caixas": [
     "O Legado de Dunwich",
     "O Caminho para Carcosa",
@@ -1328,7 +1330,8 @@
     "Limiar da Terra",
     "As Chaves Escarlates",
     "A Cidade Submersa"
-   ]
+   ],
+   "comentario": "A Galápagos imprimiu este traço de dois jeitos: \"Experiente\" em O Legado de Dunwich (Golpe Feroz, Dedução nível 2) e \"Especialista\" em O Caminho para Carcosa (carta 03007). Adotamos \"Especialista\"."
   },
   {
    "en": "Extradimensional",
@@ -1403,12 +1406,12 @@
   {
    "en": "Fated",
    "pt": "Predestinado",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Flurry of Blows",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "A Era Esquecida",
@@ -1420,12 +1423,12 @@
   {
    "en": "Favor",
    "pt": "Favor",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Miracle Wish",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "O Círculo Desfeito",
@@ -1451,12 +1454,12 @@
   {
    "en": "Firearm",
    "pt": "Arma de Fogo",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Caixa Básica",
+   "carta": ".45 Automática",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -1509,12 +1512,12 @@
   {
    "en": "Footwear",
    "pt": "Calçado",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Botas de Caminhada",
+   "data": "2026-12-26",
    "caixas": [
     "O Círculo Desfeito",
     "Limiar da Terra"
@@ -1563,12 +1566,12 @@
   {
    "en": "Fortune",
    "pt": "Sorte",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "As Chaves Escarlates",
+   "carta": "Uma na Agulha",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -1612,12 +1615,12 @@
   {
    "en": "Gambit",
    "pt": "Gambito",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Practice Makes Perfect",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "A Era Esquecida",
@@ -1702,16 +1705,17 @@
   },
   {
    "en": "Grant",
-   "pt": "Financiamento",
-   "conferido": false,
+   "pt": "Concessão",
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Scientific Studies Grant",
+   "data": "2026-12-26",
    "caixas": [
     "A Cidade Submersa"
-   ]
+   ],
+   "sugestao_anterior": "Financiamento"
   },
   {
    "en": "Graveyard",
@@ -1927,12 +1931,12 @@
   {
    "en": "Illicit",
    "pt": "Ilícito",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Thompson .45",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -1950,12 +1954,12 @@
   {
    "en": "Improvised",
    "pt": "Improvisado",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "\"Throw the Book at Them!\"",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "A Era Esquecida",
@@ -2059,12 +2063,12 @@
   {
    "en": "Insight",
    "pt": "Introspecção",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Atrasar o Inevitável",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -2082,12 +2086,12 @@
   {
    "en": "Instrument",
    "pt": "Instrumento",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Flute of the Outer Gods",
+   "data": "2026-12-26",
    "caixas": [
     "O Legado de Dunwich",
     "Os Devoradores de Sonhos",
@@ -2368,12 +2372,12 @@
   {
    "en": "Mask",
    "pt": "Máscara",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Wolf Mask (The Moon's Sire)",
+   "data": "2026-12-26",
    "caixas": [
     "O Banquete de Hemlock Vale"
    ]
@@ -2395,13 +2399,13 @@
   },
   {
    "en": "Melee",
-   "pt": "Corpo a corpo",
-   "conferido": false,
+   "pt": "Corpo a Corpo",
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Crowbar",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -2414,7 +2418,8 @@
     "As Chaves Escarlates",
     "O Banquete de Hemlock Vale",
     "A Cidade Submersa"
-   ]
+   ],
+   "sugestao_anterior": "Corpo a corpo"
   },
   {
    "en": "Mexico City",
@@ -2617,12 +2622,12 @@
   {
    "en": "Occult",
    "pt": "Oculto",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Espelho Sagrado",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "O Círculo Desfeito",
@@ -2751,12 +2756,12 @@
   {
    "en": "Paradox",
    "pt": "Paradoxo",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "As Chaves Escarlates",
+   "carta": "Charada Existencial",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "A Era Esquecida",
@@ -2796,12 +2801,12 @@
   {
    "en": "Patron",
    "pt": "Patrono",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Caminho para Carcosa",
+   "carta": "Charles Ross, Esq. (Aquisições e Solicitações)",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "A Cidade Submersa"
@@ -2810,12 +2815,12 @@
   {
    "en": "Performer",
    "pt": "Intérprete",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Marie Lambeau (A Artista)",
+   "data": "2026-12-26",
    "caixas": [
     "O Legado de Dunwich",
     "O Caminho para Carcosa",
@@ -2853,12 +2858,12 @@
   {
    "en": "Police",
    "pt": "Polícia",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Alice Luxley (Guarda Destemida)",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "A Era Esquecida",
@@ -2918,12 +2923,12 @@
   {
    "en": "Practiced",
    "pt": "Treinado",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Era Esquecida",
+   "carta": "Assumir a Iniciativa",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -3005,12 +3010,12 @@
   {
    "en": "Ranged",
    "pt": "À Distância",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Granadas Mk 1",
+   "data": "2026-12-26",
    "caixas": [
     "A Era Esquecida",
     "O Círculo Desfeito",
@@ -3059,12 +3064,12 @@
   {
    "en": "Research",
    "pt": "Pesquisa",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Astounding Revelation",
+   "data": "2026-12-26",
    "caixas": [
     "Os Devoradores de Sonhos"
    ]
@@ -3086,12 +3091,12 @@
   {
    "en": "Resolute",
    "pt": "Resoluto",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Hank Samson (The Farmhand)",
+   "data": "2026-12-26",
    "caixas": [
     "Limiar da Terra",
     "O Banquete de Hemlock Vale"
@@ -3113,12 +3118,12 @@
   {
    "en": "Ritual",
    "pt": "Ritual",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Evanescent Ascension (The Morning Star)",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "A Era Esquecida",
@@ -3199,16 +3204,17 @@
   },
   {
    "en": "Rot",
-   "pt": "Podridão",
-   "conferido": false,
+   "pt": "Putrefação",
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Abyssal Rot",
+   "data": "2026-12-26",
    "caixas": [
     "O Banquete de Hemlock Vale"
-   ]
+   ],
+   "sugestao_anterior": "Podridão"
   },
   {
    "en": "Ruined",
@@ -3292,12 +3298,12 @@
   {
    "en": "Scholar",
    "pt": "Acadêmico",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Banquete de Hemlock Vale",
+   "carta": "Kōhaku Narukami (The Folklorist)",
+   "data": "2026-12-26",
    "caixas": [
     "Os Devoradores de Sonhos",
     "A Conspiração de Innsmouth",
@@ -3309,12 +3315,12 @@
   {
    "en": "Science",
    "pt": "Ciência",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Caixa Básica",
+   "carta": "Primeiros Socorros",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -3328,16 +3334,17 @@
   },
   {
    "en": "Scion",
-   "pt": "Descendente",
-   "conferido": false,
+   "pt": "Rebento",
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "The Great Work (Divide and Unite) — no verso: Lost Homunculus (The Forgotten Child)",
+   "data": "2026-12-26",
    "caixas": [
     "A Cidade Submersa"
-   ]
+   ],
+   "sugestao_anterior": "Descendente"
   },
   {
    "en": "Seafloor",
@@ -3396,12 +3403,12 @@
   {
    "en": "Service",
    "pt": "Serviço",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Relatório de Inteligência",
+   "data": "2026-12-26",
    "caixas": [
     "O Círculo Desfeito",
     "Limiar da Terra"
@@ -3512,12 +3519,12 @@
   {
    "en": "Song",
    "pt": "Canção",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Legado de Dunwich",
+   "carta": "Canção dos Mortos",
+   "data": "2026-12-26",
    "caixas": [
     "O Legado de Dunwich",
     "O Círculo Desfeito"
@@ -3594,12 +3601,12 @@
   {
    "en": "Spirit",
    "pt": "Espírito",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Solemn Vow",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -3724,12 +3731,12 @@
   {
    "en": "Summon",
    "pt": "Invocação",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "As Chaves Escarlates",
+   "carta": "Serviçal Invocado",
+   "data": "2026-12-26",
    "caixas": [
     "Os Devoradores de Sonhos",
     "As Chaves Escarlates",
@@ -3813,12 +3820,12 @@
   {
    "en": "Synergy",
    "pt": "Sinergia",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Aglomerar",
+   "data": "2026-12-26",
    "caixas": [
     "Limiar da Terra"
    ]
@@ -3826,12 +3833,12 @@
   {
    "en": "Tactic",
    "pt": "Tática",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Atrasar o Inevitável",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -3849,12 +3856,12 @@
   {
    "en": "Talent",
    "pt": "Talento",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Caixa Básica",
+   "carta": "Primeiros Socorros",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
@@ -3872,12 +3879,12 @@
   {
    "en": "Tarot",
    "pt": "Tarô",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Ás de Espadas (Que Sua Flecha Voe Certeira)",
+   "data": "2026-12-26",
    "caixas": [
     "O Círculo Desfeito"
    ]
@@ -4048,12 +4055,12 @@
   {
    "en": "Trap",
    "pt": "Armadilha",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "As Chaves Escarlates",
+   "carta": "Armadilha Improvisada",
+   "data": "2026-12-26",
    "caixas": [
     "O Caminho para Carcosa",
     "A Era Esquecida",
@@ -4064,12 +4071,12 @@
   {
    "en": "Trick",
    "pt": "Truque",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Tiro de Advertência",
+   "data": "2026-12-26",
    "caixas": [
     "O Legado de Dunwich",
     "O Caminho para Carcosa",
@@ -4138,12 +4145,12 @@
   {
    "en": "Upgrade",
    "pt": "Aprimoramento",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "As Chaves Escarlates",
+   "carta": "Modificações Personalizadas",
+   "data": "2026-12-26",
    "caixas": [
     "A Era Esquecida",
     "O Círculo Desfeito",
@@ -4289,12 +4296,12 @@
   {
    "en": "Weapon",
    "pt": "Arma",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Crowbar",
+   "data": "2026-12-26",
    "caixas": [
     "Caixa Básica",
     "O Legado de Dunwich",
