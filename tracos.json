@@ -414,12 +414,12 @@
   {
    "en": "Broken",
    "pt": "Instável",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Disciplina (Alinhamento de Espírito) — no verso: Disciplina (Alinhamento de Espírito)",
+   "data": "2026-12-27",
    "caixas": [
     "Limiar da Terra"
    ]
@@ -789,12 +789,12 @@
   {
    "en": "Coterie",
    "pt": "Confraria",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "As Chaves Escarlates",
+   "carta": "Agente Fletcher",
+   "data": "2026-12-27",
    "caixas": [
     "As Chaves Escarlates"
    ]
@@ -1156,28 +1156,29 @@
   {
    "en": "Eidolon",
    "pt": "Eidolon",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Memory of an Unrequited Love",
+   "data": "2026-12-27",
    "caixas": [
     "Limiar da Terra"
    ]
   },
   {
    "en": "Elder Thing",
-   "pt": "Coisa Ancestral",
-   "conferido": false,
+   "pt": "Ser Ancestral",
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Constricting Elder Thing",
+   "data": "2026-12-27",
    "caixas": [
     "Limiar da Terra"
-   ]
+   ],
+   "sugestao_anterior": "Coisa Ancestral"
   },
   {
    "en": "Elite",
@@ -1303,16 +1304,17 @@
   },
   {
    "en": "Expedition",
-   "pt": "Expedition",
-   "conferido": false,
+   "pt": "Expedição",
+   "conferido": true,
    "origem": "pt.arkhamdb",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Mineral Specimen",
+   "data": "2026-12-27",
    "caixas": [
     "Limiar da Terra"
-   ]
+   ],
+   "sugestao_anterior": "Expedition"
   },
   {
    "en": "Expert",
@@ -1367,15 +1369,16 @@
   {
    "en": "Falcon Point",
    "pt": "Falcon Point",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Lighthouse Keeper's Cottage",
+   "data": "2026-12-27",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "comentario": "Não veio de carta impressa: tradução usada pela IC do vaquinha."
   },
   {
    "en": "Familiar",
@@ -1680,12 +1683,12 @@
   {
    "en": "Glacier",
    "pt": "Geleira",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Barrier Camp",
+   "data": "2026-12-27",
    "caixas": [
     "Limiar da Terra"
    ]
@@ -1759,16 +1762,17 @@
   },
   {
    "en": "Hardship",
-   "pt": "Adversidade",
-   "conferido": false,
+   "pt": "Dificuldade",
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Cidade Submersa",
+   "carta": "Down and Out",
+   "data": "2026-12-27",
    "caixas": [
     "A Cidade Submersa"
-   ]
+   ],
+   "sugestao_anterior": "Adversidade"
   },
   {
    "en": "Haunted",
@@ -1853,15 +1857,16 @@
   {
    "en": "Hideout",
    "pt": "Esconderijo",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "New Church Green",
+   "data": "2026-12-27",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "comentario": "Não veio de carta impressa: tradução usada pela IC do vaquinha."
   },
   {
    "en": "Historical Society",
@@ -1918,15 +1923,16 @@
   {
    "en": "Hybrid",
    "pt": "Híbrido",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Apostle of Dagon",
+   "data": "2026-12-27",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "comentario": "Não veio de carta impressa: tradução usada pela IC do vaquinha."
   },
   {
    "en": "Illicit",
@@ -2037,15 +2043,16 @@
   {
    "en": "Innsmouth",
    "pt": "Innsmouth",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "New Church Green",
+   "data": "2026-12-27",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "comentario": "Não veio de carta impressa: tradução usada pela IC do vaquinha."
   },
   {
    "en": "Insect",
@@ -2101,15 +2108,16 @@
   {
    "en": "Island",
    "pt": "Ilha",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Black Reef",
+   "data": "2026-12-27",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "comentario": "Não veio de carta impressa: tradução usada pela IC do vaquinha."
   },
   {
    "en": "Istanbul",
@@ -2150,12 +2158,12 @@
   {
    "en": "Job",
    "pt": "Trabalho",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Bounty Contracts",
+   "data": "2026-12-27",
    "caixas": [
     "Os Devoradores de Sonhos"
    ]
@@ -2346,12 +2354,12 @@
   {
    "en": "Mainland",
    "pt": "Continente",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Remnants of Lake’s Camp",
+   "data": "2026-12-27",
    "caixas": [
     "Limiar da Terra"
    ]
@@ -2437,25 +2445,26 @@
   {
    "en": "Midtown",
    "pt": "Centro",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Marsh Refinery",
+   "data": "2026-12-27",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "comentario": "Não veio de carta impressa: tradução usada pela IC do vaquinha."
   },
   {
    "en": "Mirage",
    "pt": "Miragem",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Prison of Memories",
+   "data": "2026-12-27",
    "caixas": [
     "Limiar da Terra"
    ]
@@ -2535,12 +2544,12 @@
   {
    "en": "Mountains",
    "pt": "Montanhas",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Crystalline Cavern",
+   "data": "2026-12-27",
    "caixas": [
     "Limiar da Terra"
    ]
@@ -2561,12 +2570,12 @@
   {
    "en": "Mystery",
    "pt": "Mistério",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "O Círculo Desfeito",
+   "carta": "Caso Não Solucionado",
+   "data": "2026-12-27",
    "caixas": [
     "A Era Esquecida",
     "O Círculo Desfeito",
@@ -2641,15 +2650,16 @@
   {
    "en": "Ocean",
    "pt": "Oceano",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Black Reef",
+   "data": "2026-12-27",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "comentario": "Não veio de carta impressa: tradução usada pela IC do vaquinha."
   },
   {
    "en": "Omen",
@@ -3165,15 +3175,16 @@
   {
    "en": "Road",
    "pt": "Estrada",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Long Way Around",
+   "data": "2026-12-27",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "comentario": "Não veio de carta impressa: tradução usada pela IC do vaquinha."
   },
   {
    "en": "Rooftop",
@@ -3390,12 +3401,12 @@
   {
    "en": "Serpent",
    "pt": "Serpente",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Era Esquecida",
+   "carta": "Serpentes de Yig",
+   "data": "2026-12-27",
    "caixas": [
     "A Era Esquecida"
    ]
@@ -3792,15 +3803,16 @@
   {
    "en": "Suspect",
    "pt": "Suspeito",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Othera Gilman (Proprietress of the Hotel)",
+   "data": "2026-12-27",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "comentario": "Não veio de carta impressa: tradução usada pela IC do vaquinha."
   },
   {
    "en": "Syndicate",
@@ -3972,12 +3984,12 @@
   {
    "en": "Tindalos",
    "pt": "Tindalos",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Os Devoradores de Sonhos",
+   "carta": "Unbound Beast",
+   "data": "2026-12-27",
    "caixas": [
     "Os Devoradores de Sonhos"
    ]
@@ -4093,28 +4105,29 @@
   {
    "en": "Unbroken",
    "pt": "Íntegro",
-   "conferido": false,
+   "conferido": true,
    "origem": "glossário",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Disciplina (Alinhamento de Espírito)",
+   "data": "2026-12-27",
    "caixas": [
     "Limiar da Terra"
    ]
   },
   {
    "en": "Uncharted",
-   "pt": "Inexplorado",
-   "conferido": false,
+   "pt": "Não Mapeado",
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "Limiar da Terra",
+   "carta": "Crystalline Cavern",
+   "data": "2026-12-27",
    "caixas": [
     "Limiar da Terra"
-   ]
+   ],
+   "sugestao_anterior": "Inexplorado"
   },
   {
    "en": "Unlit",
@@ -4377,15 +4390,16 @@
   {
    "en": "Y'ha-nthlei",
    "pt": "Y'ha-nthlei",
-   "conferido": false,
+   "conferido": true,
    "origem": "sugestão IA",
-   "revisor": "",
-   "caixa": "",
-   "carta": "",
-   "data": "",
+   "revisor": "Júlio Gonçalves",
+   "caixa": "A Conspiração de Innsmouth",
+   "carta": "Lair of Dagon",
+   "data": "2026-12-27",
    "caixas": [
     "A Conspiração de Innsmouth"
-   ]
+   ],
+   "comentario": "Não veio de carta impressa: tradução usada pela IC do vaquinha."
   },
   {
    "en": "Yithian",
